@@ -9,6 +9,7 @@ Legend has it that in a temple in the Far East, priests are attempting to move a
 <img src="https://github.com/user-attachments/assets/3bb173ea-b03d-42c8-a3a5-a811d72c3427"
 width=75% height=75%>
 
+### The Attempt at a Solution
     void hanoi(int n, int Peg1, int Peg2, int Peg3)
     {
         if (n == 1)
